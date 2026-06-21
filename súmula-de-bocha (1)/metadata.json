@@ -1,0 +1,6 @@
+{
+  "name": "Súmula de Bocha",
+  "description": "Placar e gerador de súmula oficial de Bocha com envio de começo de jogo via WhatsApp e impressão formatada em A4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
